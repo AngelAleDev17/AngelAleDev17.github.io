@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a Computer Systems Engineering student at Universidad Juárez Autónoma de Tabasco (UJAT), with graduation expected in 2027. My main interests are **cybersecurity** (network defense and cryptography) and **computer networks**, along with Linux and hardware repair.
+I am a Computer Systems Engineering student at Universidad Juárez Autónoma de Tabasco (UJAT), with graduation expected in 2027. My main interests are **cybersecurity** (network defense and cryptography) and **computer networks**, along with Linux and hardware repair. I am also interested in **algorithms**, **artificial intelligence** (including neural networks) and related areas of computer science, as well as **mathematics** and **physics**.
 
-I plan to pursue a **Master's degree focused on cybersecurity**. I am always looking for **research stays, scholarships, and competitions** where I can keep learning. If you know of an opportunity, feel free to contact me at [angelalegriavidal17@gmail.com](mailto:angelalegriavidal17@gmail.com) or [angelaledev@gmail.com](mailto:angelaledev@gmail.com).
+I plan to pursue a **Master's degree focused on cybersecurity**. I am always looking for **research stays, scholarships, and competitions** where I can keep learning. If you know of an opportunity, feel free to contact me at [angelalegriavidal17@gmail.com](mailto:angelalegriavidal17@gmail.com) or at my GitHub email, [angelaledev@gmail.com](mailto:angelaledev@gmail.com).
 
 ## News
 
